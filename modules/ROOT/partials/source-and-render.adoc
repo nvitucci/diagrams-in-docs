@@ -1,0 +1,10 @@
+*Asciidoc source*
+
+[source]
+------
+include::partial${diagram-example}.adoc[]
+------
+
+*Result*
+
+include::partial${diagram-example}.adoc[]

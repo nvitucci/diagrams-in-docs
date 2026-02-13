@@ -1,0 +1,13 @@
+[mermaid,width=600]
+----
+---
+config:
+  theme: 'base'
+  themeVariables:
+    pie1: '#BB2528'
+    pie2: '#F8B229'
+---
+pie title Did this actually happen?
+    "No" : 85
+    "No but in yellow" : 15
+----

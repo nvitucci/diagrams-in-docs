@@ -1,0 +1,19 @@
+[plantuml]
+----
+@startebnf
+<style>
+element {
+  ebnf {
+    LineColor blue
+    Fontcolor green
+    Backgroundcolor palegreen
+    note {
+      Backgroundcolor pink
+    }
+  }
+}
+</style>
+title Merge statement syntax
+merge_statement = "MERGE", merge_graph_pattern, [ merge_action ];
+@endebnf
+----

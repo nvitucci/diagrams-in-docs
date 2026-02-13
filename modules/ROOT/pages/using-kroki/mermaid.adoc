@@ -2,26 +2,13 @@
 
 == Flowchart
 
-[mermaid]
-----
-flowchart LR
-
-A@{ shape: cyl, label: "Database" } -->|Text| B(Round)
-B --> C{Decision}
-C -->|One| D[Result 1]
-C -->|Two| E[Result 2]
-----
+:diagram-example: mermaid-flowchart
+include::partial$source-and-render.adoc[]
 
 == Sequence diagram
 
-[mermaid]
-----
-sequenceDiagram
-    actor Alice
-    actor Bob
-    Alice->>Bob: Hi Bob
-    Bob->>Alice: Hi Alice
-----
+:diagram-example: mermaid-sequence
+include::partial$source-and-render.adoc[]
 
 == Pie
 
@@ -31,16 +18,5 @@ You need to specify `width` and/or `height` manually for this, otherwise the res
 Alternatively, use PNG.
 ====
 
-[mermaid,width=600]
-----
----
-config:
-  theme: 'base'
-  themeVariables:
-    pie1: '#BB2528'
-    pie2: '#F8B229'
----
-pie title Did this actually happen?
-    "No" : 85
-    "No but in yellow" : 15
-----
+:diagram-example: mermaid-pie
+include::partial$source-and-render.adoc[]

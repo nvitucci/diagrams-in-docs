@@ -1,0 +1,21 @@
+[graphviz]
+----
+digraph L {
+  graph [
+    layout="fdp"
+  ]
+  node [shape=circle style=filled color="gray20" fillcolor="gray" fixedsize=true width=1]
+  edge [color="gray" fontcolor="black"]
+  N0 [label = "John"]
+  N0 -> N3 [label = "FRIEND"]
+  N0 -> N1 [label = "FRIEND"]
+  N0 -> N5 [label = "FRIEND"]
+  N1 [label = "Joe"]
+  N1 -> N2 [label = "FRIEND"]
+  N2 [label = "Steve"]
+  N3 [label = "Sara"]
+  N3 -> N4 [label = "FRIEND"]
+  N4 [label = "Maria"]
+  N5 [label = "Thomas"]
+}
+----

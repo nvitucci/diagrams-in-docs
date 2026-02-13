@@ -32,6 +32,7 @@ asciidoc:
   - "@neo4j-documentation/remote-include"
   - "@neo4j-documentation/macros"
   - "@neo4j-antora/mark-terms"
+  - asciidoctor-kroki
   attributes:
     # page-attributes are used by the ui-bundle and by extensions
     page-theme: docs
@@ -58,3 +59,4 @@ asciidoc:
     neo4j-base-uri: https://neo4j.com
     neo4j-docs-base-uri: '{neo4j-base-uri}/docs'
     common-license-page-uri: '{neo4j-docs-base-uri}/license'
+    kroki-fetch-diagram: true

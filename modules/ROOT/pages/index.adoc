@@ -1,24 +1,7 @@
-ifdef::backend-pdf[]
-= Neo4j docs template
-endif::[]
-ifndef::backend-pdf[]
-= Docs template
-endif::[]
-:description: A template repo to clone a new docs project from
+= Asciidoc for diagrams
 
+You can use Asciidoc to render diagrams from code blocks.
 
-This is the main index page for your docs project.
+The easiest way is to use the xref:using-kroki/index.adoc[Asciidoctor Kroki extension].
 
-== Start page
-
-When you build your content locally, this page should be specified as the start page in _preview.yml_.
-
-[source, yaml, role=noheader]
-----
-start_page: docs-template:ROOT:index.adoc
-----
-
-[TIP]
-====
-This repo contains example content such as asciidoc pages, re-usable fragments, and examples, to show where different types of files should be stored in an Antora project.
-====
+This docset is build using the link:https://github.com/neo4j/docs-template[Neo4j Docs template], so it assumes you are working on a docset created in the same way.

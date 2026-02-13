@@ -34,6 +34,7 @@ asciidoc:
   - "@neo4j-documentation/remote-include"
   - "@neo4j-documentation/macros"
   - "@neo4j-antora/mark-terms"
+  - asciidoctor-kroki
   attributes:
     # page-attributes are used by the ui-bundle and by extensions
     page-theme: docs

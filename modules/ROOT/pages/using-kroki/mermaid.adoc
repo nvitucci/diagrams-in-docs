@@ -1,0 +1,46 @@
+= Mermaid
+
+== Flowchart
+
+[mermaid]
+----
+flowchart LR
+
+A@{ shape: cyl, label: "Database" } -->|Text| B(Round)
+B --> C{Decision}
+C -->|One| D[Result 1]
+C -->|Two| E[Result 2]
+----
+
+== Sequence diagram
+
+[mermaid]
+----
+sequenceDiagram
+    actor Alice
+    actor Bob
+    Alice->>Bob: Hi Bob
+    Bob->>Alice: Hi Alice
+----
+
+== Pie
+
+[NOTE]
+====
+You need to specify `width` and/or `height` manually for this, otherwise the resulting SVG may result in 0-size (see link:https://github.com/asciidoctor/asciidoctor-kroki/issues/464#event-18715727350[the related GH issue]).
+Alternatively, use PNG.
+====
+
+[mermaid,width=600]
+----
+---
+config:
+  theme: 'base'
+  themeVariables:
+    pie1: '#BB2528'
+    pie2: '#F8B229'
+---
+pie title Did this actually happen?
+    "No" : 85
+    "No but in yellow" : 15
+----

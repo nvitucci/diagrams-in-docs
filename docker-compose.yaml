@@ -1,0 +1,19 @@
+services:
+  kroki:
+    image: yuzutech/kroki
+    depends_on:
+      - mermaid
+      - excalidraw
+    environment:
+      - KROKI_MERMAID_HOST=mermaid
+      - KROKI_EXCALIDRAW_HOST=excalidraw
+    ports:
+      - "8100:8000"
+  mermaid:
+    image: yuzutech/kroki-mermaid
+    expose:
+      - "8102"
+  excalidraw:
+    image: yuzutech/kroki-excalidraw
+    expose:
+      - "8104"

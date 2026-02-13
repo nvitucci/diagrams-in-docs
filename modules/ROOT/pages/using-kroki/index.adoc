@@ -1,0 +1,35 @@
+= The Asciidoctor Kroki extension
+
+The `asciidoctor-kroki` link:https://github.com/asciidoctor/asciidoctor-kroki[extension] is useful to render diagrams from text using the external link:https://kroki.io[Kroki] service.
+This means that, by default, every diagram created using this extension is sent over to the Kroki server to be rendered.
+
+To use the extension, you need to do the following:
+
+. Add `asciidoctor-kroki` as a dependency in the `package.json` file (for example, add `"asciidoctor-kroki": "^0.18.1"`).
+. Add `asciidoctor-kroki` as an Asciidoc extension in both playbooks.
+. Add `kroki-fetch-diagram: true` as an Asciidoc attribute in both playbooks.
+This saves the diagrams rendered by the Kroki server at build time.
+If not set, the diagrams will be fetched every time the page is opened.
+
+See the `preview.yml` file included in this repository as an example.
+
+[NOTE]
+====
+Since the build process sends all the diagrams to an external server, the build may take longer.
+====
+
+== Install Kroki locally
+
+The alternative to using an external server is to install and run Kroki locally, for example via Docker.
+
+* If you *do not need* to render Mermaid or Excalidraw diagrams, you can use the Kroki image directly:
++
+[source, console]
+----
+$ docker run -p 8100:8000 yuzutech/kroki
+----
+
+* If you *need* Mermaid and/or Excalidraw, use `docker-compose up -d` with the `docker-compose.yaml` file included in this repository.
+See more information on link:https://docs.kroki.io/kroki/setup/use-docker-or-podman/[] and link:https://hub.docker.com/r/yuzutech/kroki[].
+
+When the Kroki server is running, update the playbooks accordingly by adding the `kroki-server-url` Asciidoc attribute (for example, `kroki-server-url: http://localhost:8100`.

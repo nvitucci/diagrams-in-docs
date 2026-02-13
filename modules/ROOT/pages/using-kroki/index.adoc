@@ -32,6 +32,6 @@ $ docker run -p 8100:8000 yuzutech/kroki
 ----
 
 * If you *need* Mermaid and/or Excalidraw, use `docker-compose up -d` with the `docker-compose.yaml` file included in this repository.
-See more information on link:https://docs.kroki.io/kroki/setup/use-docker-or-podman/[] and link:https://hub.docker.com/r/yuzutech/kroki[].
+See more information on the link:https://docs.kroki.io/kroki/setup/use-docker-or-podman/[Kroki docs] and link:https://hub.docker.com/r/yuzutech/kroki[Docker Hub].
 
-When the Kroki server is running, update the playbooks accordingly by adding the `kroki-server-url` Asciidoc attribute (for example, `kroki-server-url: http://localhost:8100`.
+When the Kroki server is running, update the playbooks accordingly by adding the `kroki-server-url` Asciidoc attribute (for example, `kroki-server-url: http://localhost:8100`).

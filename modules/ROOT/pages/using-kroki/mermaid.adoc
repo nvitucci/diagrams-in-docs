@@ -14,7 +14,7 @@ include::partial$source-and-render.adoc[]
 
 === With actors
 
-:diagram-example: mermaid-sequence
+:diagram-example: mermaid-sequence-actors
 include::partial$source-and-render.adoc[]
 
 === With DBs

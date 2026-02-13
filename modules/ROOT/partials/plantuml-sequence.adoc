@@ -1,0 +1,10 @@
+[plantuml]
+----
+@startuml
+participant Alice #BB2528
+participant Bob #F8B229
+
+Alice -> Bob : Hi Bob
+Bob -> Alice: Hi Alice
+@enduml
+----

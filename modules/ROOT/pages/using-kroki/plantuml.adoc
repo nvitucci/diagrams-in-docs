@@ -1,4 +1,16 @@
 = PlantUML
 
-:diagram-example: plantuml
+== EBNF
+
+:diagram-example: plantuml-ebnf
+include::partial$source-and-render.adoc[]
+
+== JSON
+
+:diagram-example: plantuml-json
+include::partial$source-and-render.adoc[]
+
+== Sequence diagram
+
+:diagram-example: plantuml-sequence
 include::partial$source-and-render.adoc[]

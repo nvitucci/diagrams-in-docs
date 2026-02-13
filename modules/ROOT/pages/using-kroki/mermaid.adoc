@@ -7,7 +7,19 @@ include::partial$source-and-render.adoc[]
 
 == Sequence diagram
 
+=== Default
+
+:diagram-example: mermaid-sequence-default
+include::partial$source-and-render.adoc[]
+
+=== With actors
+
 :diagram-example: mermaid-sequence
+include::partial$source-and-render.adoc[]
+
+=== With DBs
+
+:diagram-example: mermaid-sequence-dbs
 include::partial$source-and-render.adoc[]
 
 == Pie

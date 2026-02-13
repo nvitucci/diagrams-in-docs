@@ -13,9 +13,11 @@ If not set, the diagrams will be fetched every time the page is opened.
 
 See the `preview.yml` file included in this repository as an example.
 
-[NOTE]
+[IMPORTANT]
 ====
 Since the build process sends all the diagrams to an external server, the build may take longer.
+
+If you have many diagrams, or you rebuild the docset many times, the build can potentially fail.
 ====
 
 == Install Kroki locally

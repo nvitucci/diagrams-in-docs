@@ -6,8 +6,8 @@ This means that, by default, every diagram created using this extension is sent 
 To use the extension, you need to do the following:
 
 . Add `asciidoctor-kroki` as a dependency in the `package.json` file (for example, add `"asciidoctor-kroki": "^0.18.1"`).
-. Add `asciidoctor-kroki` as an Asciidoc extension in both playbooks.
-. Add `kroki-fetch-diagram: true` as an Asciidoc attribute in both playbooks.
+. Add `asciidoctor-kroki` as an Asciidoc extension in all playbooks.
+. Add `kroki-fetch-diagram: true` as an Asciidoc attribute in all playbooks.
 This saves the diagrams rendered by the Kroki server at build time.
 If not set, the diagrams will be fetched every time the page is opened.
 
